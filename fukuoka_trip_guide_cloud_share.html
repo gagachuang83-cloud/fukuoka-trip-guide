@@ -1,0 +1,1575 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>福岡五日親子自駕行程</title>
+<meta name="description" content="福岡五天四夜親子自駕行程，含每日時間軸、交通安排、景點票價、美食伴手禮與親子提醒。">
+<meta name="theme-color" content="#ef9b62">
+<style>
+:root{
+  --ink:#27423f;
+  --paper:#fffaf2;
+  --card:#fffdf8;
+  --line:rgba(75,104,95,.12);
+  --mist:#edf5eb;
+  --sky:#e6f2f6;
+  --sand:#fae7cf;
+  --accent:#ef9b62;
+  --accent-deep:#df7d46;
+  --forest:#7ea483;
+  --forest-deep:#5f8570;
+  --lake:#8bb7c8;
+  --gold:#caa66a;
+  --muted:#6f817d;
+  --shadow:0 24px 52px rgba(106,129,121,.12);
+  --paper-shadow:0 12px 30px rgba(95,133,112,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:"PingFang TC","Noto Sans TC","Microsoft JhengHei","Hiragino Sans","Yu Gothic",sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(230,242,246,.92), transparent 30%),
+    radial-gradient(circle at top right, rgba(250,231,207,.88), transparent 28%),
+    radial-gradient(circle at bottom right, rgba(237,245,235,.9), transparent 26%),
+    linear-gradient(180deg,#fffdf7 0%,#fff7ee 100%);
+  color:var(--ink);
+  font-size:15px;
+  line-height:1.8;
+  min-height:100vh;
+}
+body::before{
+  content:'';
+  position:fixed;
+  inset:0;
+  background:
+    linear-gradient(rgba(255,255,255,.42) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,.22) 1px,transparent 1px);
+  background-size:32px 32px;
+  opacity:.22;
+  pointer-events:none;
+}
+body::after{
+  content:'';
+  position:fixed;
+  inset:0;
+  background:
+    radial-gradient(circle at 12% 22%, rgba(239,155,98,.08) 0 10px, transparent 11px),
+    radial-gradient(circle at 86% 18%, rgba(139,183,200,.08) 0 12px, transparent 13px),
+    radial-gradient(circle at 84% 76%, rgba(126,164,131,.07) 0 14px, transparent 15px);
+  opacity:.9;
+  pointer-events:none;
+}
+nav{
+  position:sticky;
+  top:0;
+  z-index:100;
+  background:rgba(255,250,242,.86);
+  backdrop-filter:blur(16px);
+  border-bottom:1px solid rgba(111,129,125,.12);
+  padding:12px 16px 10px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+}
+.nav-logo{
+  font-family:"Noto Serif TC","PMingLiU","Songti TC","Yu Mincho","Hiragino Mincho ProN",serif;
+  font-weight:800;
+  font-size:15px;
+  color:var(--accent-deep);
+  letter-spacing:.08em;
+  white-space:nowrap;
+  position:relative;
+  padding-left:6px;
+}
+.nav-logo::before{
+  content:'';
+  position:absolute;
+  left:0;
+  top:2px;
+  bottom:2px;
+  width:3px;
+  border-radius:999px;
+  background:linear-gradient(180deg,var(--accent),var(--forest));
+}
+.nav-links{
+  display:flex;
+  gap:6px;
+  overflow-x:auto;
+  scrollbar-width:none;
+}
+.nav-links::-webkit-scrollbar{display:none;}
+.nav-links button{
+  background:rgba(255,255,255,.72);
+  border:1px solid rgba(126,164,131,.12);
+  cursor:pointer;
+  font-size:12px;
+  color:var(--muted);
+  padding:8px 13px;
+  border-radius:999px;
+  font-family:"PingFang TC","Noto Sans TC","Microsoft JhengHei","Hiragino Sans","Yu Gothic",sans-serif;
+  transition:all .24s ease;
+  white-space:nowrap;
+  box-shadow:0 6px 14px rgba(126,164,131,.06);
+}
+.nav-links button:hover,
+.nav-links button.active{
+  background:linear-gradient(135deg,var(--accent),#f2b17d);
+  border-color:transparent;
+  color:#fff;
+  box-shadow:0 12px 24px rgba(223,125,70,.2);
+}
+.nav-links button:focus-visible{
+  outline:2px solid rgba(139,183,200,.6);
+  outline-offset:2px;
+}
+.section{
+  display:none;
+  padding:26px 16px 44px;
+  max-width:980px;
+  margin:0 auto;
+}
+.section.active{display:grid;gap:20px;}
+.hero{
+  background:
+    linear-gradient(135deg, rgba(255,255,255,.28), transparent 34%),
+    radial-gradient(circle at top right, rgba(255,255,255,.28), transparent 30%),
+    linear-gradient(145deg,#9fc8d3 0%,#b2d5cb 38%,#ffe8cc 68%,#f6b47f 100%);
+  border-radius:34px;
+  padding:28px;
+  position:relative;
+  overflow:hidden;
+  box-shadow:0 28px 70px rgba(143,172,177,.22);
+  display:grid;
+  grid-template-columns:minmax(0,1.3fr) minmax(280px,.8fr);
+  gap:18px;
+}
+.hero::before{
+  content:'福岡';
+  position:absolute;
+  right:-16px;
+  top:-2px;
+  font-family:"Noto Serif TC","PMingLiU","Songti TC","Yu Mincho","Hiragino Mincho ProN",serif;
+  font-size:70px;
+  font-weight:800;
+  color:rgba(255,255,255,.18);
+  letter-spacing:.08em;
+  line-height:1;
+  pointer-events:none;
+}
+.hero-badge{
+  background:rgba(255,255,255,.62);
+  color:var(--forest-deep);
+  font-size:10px;
+  padding:6px 12px;
+  border-radius:999px;
+  display:inline-block;
+  margin-bottom:14px;
+  letter-spacing:.16em;
+  border:1px solid rgba(255,255,255,.55);
+}
+.hero h1{
+  font-family:"Noto Serif TC","PMingLiU","Songti TC","Yu Mincho","Hiragino Mincho ProN",serif;
+  font-size:34px;
+  font-weight:800;
+  color:#fffdf9;
+  line-height:1.32;
+  margin-bottom:10px;
+  text-shadow:0 2px 10px rgba(95,133,112,.12);
+}
+.hero p{
+  color:rgba(59,83,76,.88);
+  font-size:14px;
+  max-width:520px;
+  margin-bottom:20px;
+}
+.hero-stats{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:10px;
+}
+.hs{
+  background:rgba(255,253,248,.72);
+  border:1px solid rgba(255,255,255,.5);
+  border-radius:20px;
+  padding:13px 11px;
+  text-align:left;
+  box-shadow:0 10px 24px rgba(126,164,131,.08);
+}
+.hs .v{
+  font-family:"Noto Serif TC","PMingLiU","Songti TC","Yu Mincho","Hiragino Mincho ProN",serif;
+  font-size:23px;
+  font-weight:700;
+  color:var(--ink);
+  line-height:1.05;
+}
+.hs .l{
+  font-size:10px;
+  color:var(--muted);
+  margin-top:6px;
+  letter-spacing:.06em;
+}
+.hero-journal{
+  display:grid;
+  gap:12px;
+  align-content:start;
+  position:relative;
+  z-index:1;
+}
+.journal-card{
+  background:rgba(255,253,248,.82);
+  border:1px solid rgba(255,255,255,.65);
+  border-radius:22px;
+  padding:16px 16px 14px;
+  box-shadow:var(--paper-shadow);
+  position:relative;
+}
+.journal-card::before{
+  content:'';
+  position:absolute;
+  top:-9px;
+  left:20px;
+  width:54px;
+  height:16px;
+  border-radius:4px;
+  background:rgba(139,183,200,.28);
+  transform:rotate(-5deg);
+}
+.journal-eyebrow{
+  font-size:10px;
+  letter-spacing:.14em;
+  color:var(--accent-deep);
+  font-weight:700;
+  margin-bottom:8px;
+}
+.journal-title{
+  font-family:"Noto Serif TC","PMingLiU","Songti TC","Yu Mincho","Hiragino Mincho ProN",serif;
+  font-size:18px;
+  margin-bottom:8px;
+}
+.journal-body{
+  font-size:12px;
+  color:var(--muted);
+}
+.journal-list{
+  display:grid;
+  gap:8px;
+  margin-top:10px;
+}
+.journal-list div{
+  font-size:12px;
+  color:var(--ink);
+  background:linear-gradient(180deg,rgba(237,245,235,.9),rgba(255,255,255,.9));
+  border-radius:14px;
+  padding:9px 11px;
+  border:1px dashed rgba(126,164,131,.22);
+}
+.spotlight,
+.notice,
+.cs-ok,
+.cs-warn,
+.bb,
+.food-card,
+.must-card,
+.hotel-card,
+.day-card,
+.total-box,
+.mentai-box,
+.bag-item,
+.bag-warn{
+  border:1px solid var(--line);
+  box-shadow:var(--shadow);
+}
+.spotlight{
+  background:linear-gradient(180deg,rgba(255,255,255,.96),rgba(255,250,243,.98));
+  border-radius:28px;
+  padding:22px;
+  position:relative;
+}
+.spotlight::before{
+  content:'';
+  position:absolute;
+  top:-10px;
+  right:24px;
+  width:62px;
+  height:18px;
+  background:rgba(250,231,207,.9);
+  border-radius:4px;
+  transform:rotate(3deg);
+  box-shadow:0 4px 8px rgba(202,166,106,.08);
+}
+.section-kicker{
+  font-size:11px;
+  letter-spacing:.14em;
+  color:var(--forest);
+  font-weight:700;
+  margin-bottom:8px;
+}
+.section-lead{
+  font-size:14px;
+  color:var(--muted);
+  margin-bottom:16px;
+}
+.section-intro{
+  background:linear-gradient(180deg,rgba(255,255,255,.92),rgba(255,248,239,.96));
+  border:1px solid rgba(126,164,131,.12);
+  border-radius:24px;
+  padding:18px 20px;
+  box-shadow:0 12px 26px rgba(126,164,131,.07);
+}
+.section-intro p{
+  font-size:13px;
+  color:var(--muted);
+}
+.fact-grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:12px;
+}
+.fact-card{
+  background:linear-gradient(180deg,#ffffff,#fff9f1);
+  border:1px solid rgba(126,164,131,.14);
+  border-radius:22px;
+  padding:15px;
+}
+.fact-tag{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  background:rgba(63,114,102,.1);
+  color:var(--forest);
+  border-radius:999px;
+  padding:4px 10px;
+  font-size:10px;
+  font-weight:700;
+  margin-bottom:10px;
+}
+.fact-title{
+  font-size:13px;
+  font-weight:700;
+  margin-bottom:4px;
+}
+.fact-body{
+  font-size:11px;
+  color:var(--muted);
+}
+.route-map{
+  overflow:hidden;
+}
+.route-track{
+  position:relative;
+  display:grid;
+  grid-template-columns:repeat(5,minmax(0,1fr));
+  gap:12px;
+  margin-top:14px;
+}
+.route-track::before{
+  content:'';
+  position:absolute;
+  left:8%;
+  right:8%;
+  top:36px;
+  height:3px;
+  border-radius:999px;
+  background:repeating-linear-gradient(90deg,var(--lake) 0 14px, rgba(139,183,200,.15) 14px 24px);
+}
+.route-stop{
+  position:relative;
+  display:grid;
+  gap:8px;
+  padding-top:4px;
+}
+.route-dot{
+  width:22px;
+  height:22px;
+  border-radius:50%;
+  background:linear-gradient(135deg,var(--accent),#ffd1a7);
+  box-shadow:0 0 0 6px rgba(239,155,98,.12);
+  z-index:1;
+}
+.route-stop:nth-child(2) .route-dot{background:linear-gradient(135deg,#f1c56b,#ffe1a7);}
+.route-stop:nth-child(3) .route-dot{background:linear-gradient(135deg,#8ec09a,#d9f0df);}
+.route-stop:nth-child(4) .route-dot{background:linear-gradient(135deg,#8bb7c8,#dff1f8);}
+.route-stop:nth-child(5) .route-dot{background:linear-gradient(135deg,#ef9b62,#ffd8b8);}
+.route-card{
+  background:linear-gradient(180deg,#fffefb,#fff8ef);
+  border-radius:18px;
+  border:1px solid rgba(126,164,131,.12);
+  padding:12px;
+  min-height:130px;
+}
+.route-day{
+  font-size:10px;
+  letter-spacing:.14em;
+  color:var(--accent-deep);
+  font-weight:700;
+  margin-bottom:5px;
+}
+.route-place{
+  font-family:"Noto Serif TC","PMingLiU","Songti TC","Yu Mincho","Hiragino Mincho ProN",serif;
+  font-size:15px;
+  margin-bottom:4px;
+}
+.route-note{
+  font-size:11px;
+  color:var(--muted);
+  line-height:1.65;
+}
+.family-grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:12px;
+  margin-top:8px;
+}
+.family-note{
+  background:linear-gradient(180deg,#fffefb,#fff6ea);
+  border:1px solid rgba(202,166,106,.16);
+  border-radius:22px;
+  padding:16px;
+  position:relative;
+}
+.family-note:nth-child(2){background:linear-gradient(180deg,#f7fcf6,#eef7ee);}
+.family-note:nth-child(3){background:linear-gradient(180deg,#f4fbfe,#edf7fb);}
+.family-note::before{
+  content:'';
+  position:absolute;
+  top:-8px;
+  left:18px;
+  width:42px;
+  height:14px;
+  background:rgba(255,255,255,.75);
+  border-radius:4px;
+  transform:rotate(-7deg);
+}
+.family-title{
+  font-size:13px;
+  font-weight:700;
+  margin-bottom:6px;
+}
+.family-body{
+  font-size:11px;
+  color:var(--muted);
+}
+.sec-title{
+  font-family:"Noto Serif TC","PMingLiU","Songti TC","Yu Mincho","Hiragino Mincho ProN",serif;
+  font-size:24px;
+  font-weight:700;
+  color:var(--ink);
+  margin:2px 0;
+  display:flex;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:8px;
+}
+.sec-title::before{
+  content:'';
+  width:18px;
+  height:18px;
+  border-radius:50%;
+  background:linear-gradient(135deg,var(--accent),#efb07f);
+  box-shadow:0 0 0 6px rgba(220,124,78,.12);
+  flex-shrink:0;
+}
+.notice{
+  background:linear-gradient(180deg,#fffdf7,#fff6e8);
+  border-radius:26px;
+  padding:20px;
+  border-left:5px solid var(--gold);
+}
+.notice-title{
+  font-size:14px;
+  font-weight:700;
+  color:#906321;
+  margin-bottom:10px;
+}
+.notice-item{
+  font-size:12px;
+  color:#6d5330;
+  display:flex;
+  gap:10px;
+  margin-bottom:7px;
+  line-height:1.7;
+}
+.notice-item:last-child{margin-bottom:0;}
+.notice-item::before{
+  content:'↗';
+  flex-shrink:0;
+  color:#b77729;
+}
+.upd{
+  display:inline-flex;
+  align-items:center;
+  gap:4px;
+  font-size:10px;
+  padding:3px 9px;
+  border-radius:999px;
+  background:#e3f2ea;
+  color:#245944;
+  font-weight:700;
+}
+.pill-row{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+}
+.pill{
+  background:rgba(255,255,255,.88);
+  border:1px solid var(--line);
+  border-radius:999px;
+  padding:8px 13px;
+  font-size:12px;
+  display:flex;
+  align-items:center;
+  gap:6px;
+  box-shadow:0 8px 20px rgba(126,164,131,.08);
+}
+.cs-ok,
+.cs-warn{
+  border-radius:20px;
+  padding:16px;
+}
+.cs-ok{background:linear-gradient(180deg,#eef8f3,#fbfefc);border-left:5px solid #2f8a65;}
+.cs-warn{background:linear-gradient(180deg,#fff6e6,#fffdfa);border-left:5px solid #c3842d;}
+.cs-title{
+  font-size:14px;
+  font-weight:700;
+  color:var(--ink);
+  margin-bottom:6px;
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+.cs-body{font-size:12px;color:var(--muted);line-height:1.8;}
+.cs-body strong{color:var(--ink);}
+.day-card{
+  background:rgba(255,254,250,.96);
+  border-radius:28px;
+  overflow:hidden;
+  position:relative;
+}
+.day-card::before{
+  content:'';
+  position:absolute;
+  top:14px;
+  right:22px;
+  width:54px;
+  height:14px;
+  background:rgba(139,183,200,.22);
+  border-radius:4px;
+  transform:rotate(8deg);
+  z-index:0;
+}
+.day-header{
+  display:flex;
+  align-items:center;
+  gap:14px;
+  padding:20px 18px 18px;
+  border-bottom:1px solid rgba(24,48,56,.06);
+  cursor:pointer;
+  position:relative;
+  z-index:1;
+}
+.day-num{
+  width:52px;
+  height:52px;
+  border-radius:18px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  font-family:"Noto Serif TC","PMingLiU","Songti TC","Yu Mincho","Hiragino Mincho ProN",serif;
+  flex-shrink:0;
+  font-weight:800;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.18);
+}
+.d1{background:#335f7f;color:#fff;}
+.d2{background:#4d7569;color:#fff;}
+.d3{background:#c49b4b;color:#fff;}
+.d4{background:#d77447;color:#fff;}
+.d5{background:#6a5e93;color:#fff;}
+.dn{font-size:18px;line-height:1;}
+.dd{font-size:10px;opacity:.85;margin-top:3px;}
+.day-info{flex:1;}
+.day-title{font-size:15px;font-weight:700;}
+.day-sub{font-size:12px;color:var(--muted);margin-top:4px;}
+.day-arrow{
+  width:34px;
+  height:34px;
+  border-radius:50%;
+  background:#f2eee6;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:15px;
+  color:var(--muted);
+  transition:transform .3s ease,background .3s ease;
+}
+.day-arrow.open{transform:rotate(180deg);background:#e7efe7;}
+.day-body{
+  padding:0 18px;
+  max-height:0;
+  overflow:hidden;
+  transition:max-height .45s ease,padding .3s ease;
+}
+.day-body.open{max-height:2600px;padding:4px 18px 20px;}
+.tl{position:relative;padding-left:24px;}
+.tl::before{
+  content:'';
+  position:absolute;
+  left:8px;
+  top:2px;
+  bottom:2px;
+  width:1.5px;
+  background:linear-gradient(180deg,#d7e3dd,#eadcc7);
+}
+.tl-item{position:relative;margin-bottom:14px;}
+.tl-item::before{
+  content:'';
+  position:absolute;
+  left:-19px;
+  top:9px;
+  width:9px;
+  height:9px;
+  border-radius:50%;
+  background:var(--accent);
+  box-shadow:0 0 0 5px rgba(220,124,78,.1);
+}
+.tl-item.drive::before{
+  content:'🚗';
+  background:none;
+  box-shadow:none;
+  left:-23px;
+  top:2px;
+  width:auto;
+  height:auto;
+  font-size:12px;
+}
+.tl-time{font-size:10px;color:var(--muted);font-weight:700;letter-spacing:.04em;margin-bottom:2px;}
+.tl-name{font-size:14px;font-weight:700;color:var(--ink);margin-bottom:4px;}
+.tl-desc{font-size:12px;color:var(--muted);line-height:1.78;}
+.tl-drive{
+  background:linear-gradient(180deg,#f4efe7,#f9f6f1);
+  border:1px solid rgba(24,48,56,.06);
+  border-radius:12px;
+  padding:8px 11px;
+  font-size:11px;
+  color:var(--muted);
+  margin:7px 0;
+  display:flex;
+  align-items:center;
+  gap:7px;
+}
+.tl-drive strong{color:var(--ink);}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;}
+.tag{font-size:10px;padding:3px 8px;border-radius:999px;}
+.t-food{background:#fde9d8;color:#8d4c25;}
+.t-tip{background:#e1f0e8;color:#245944;}
+.t-warn{background:#fff1d9;color:#8a5d18;}
+.t-book{background:#e0ebf7;color:#29516f;}
+.t-kids{background:#f0e5fb;color:#6a3d82;}
+.must3,
+.food-grid,
+.hotel-grid,
+.bag-grid,
+.mentai-grid,
+.total-grid,
+.fact-grid{gap:12px;}
+.must3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));}
+.must-card{
+  background:linear-gradient(180deg,#fffefb,#fff6ee);
+  border-radius:24px;
+  padding:18px 14px 15px;
+  text-align:center;
+  position:relative;
+}
+.must-label{
+  position:absolute;
+  top:-9px;
+  left:50%;
+  transform:translateX(-50%);
+  background:linear-gradient(135deg,var(--accent),var(--accent-deep));
+  color:#fff;
+  font-size:9px;
+  padding:4px 10px;
+  border-radius:999px;
+  white-space:nowrap;
+}
+.must-icon{font-size:28px;margin:11px 0 7px;}
+.must-name{font-size:12px;font-weight:700;margin-bottom:4px;}
+.must-where{font-size:10px;color:var(--muted);}
+.must-when{font-size:10px;color:var(--forest);font-weight:700;margin-top:4px;}
+.food-grid,.hotel-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));}
+.food-card{
+  background:linear-gradient(180deg,#fffefc,#fff7ee);
+  border-radius:22px;
+  padding:15px;
+  border-top:4px solid var(--accent);
+}
+.food-day{font-size:10px;color:var(--muted);margin-bottom:3px;}
+.food-icon{font-size:21px;margin-bottom:6px;}
+.food-name{font-size:14px;font-weight:700;margin-bottom:3px;}
+.food-shop{font-size:11px;color:var(--forest);margin-bottom:3px;}
+.food-price{font-size:11px;color:var(--muted);}
+.food-note{font-size:11px;color:var(--muted);margin-top:6px;line-height:1.7;}
+.souvenir-grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:12px;
+}
+.souvenir-card{
+  background:linear-gradient(180deg,#fffefb,#f8fcfb);
+  border:1px solid rgba(126,164,131,.14);
+  border-radius:22px;
+  padding:16px;
+  box-shadow:var(--paper-shadow);
+}
+.souvenir-icon{font-size:24px;margin-bottom:8px;}
+.souvenir-name{
+  font-size:14px;
+  font-weight:700;
+  margin-bottom:5px;
+}
+.souvenir-when{
+  font-size:10px;
+  color:var(--forest);
+  font-weight:700;
+  margin-bottom:5px;
+}
+.souvenir-note{
+  font-size:11px;
+  color:var(--muted);
+  line-height:1.7;
+}
+.hotel-card{
+  background:linear-gradient(180deg,#fffefb,#fff8ef);
+  border-radius:22px;
+  padding:16px;
+}
+.hotel-night{font-size:10px;font-weight:700;margin-bottom:5px;}
+.hotel-name{font-size:14px;font-weight:700;margin-bottom:4px;}
+.hotel-area{font-size:11px;color:var(--muted);margin-bottom:8px;}
+.hotel-features{display:flex;flex-wrap:wrap;gap:5px;}
+.hf{
+  font-size:10px;
+  padding:3px 8px;
+  border-radius:999px;
+  background:#f0ebe3;
+  color:var(--muted);
+}
+.cl-item{
+  display:flex;
+  align-items:flex-start;
+  gap:10px;
+  padding:10px 0;
+  border-bottom:.5px solid rgba(24,48,56,.08);
+  cursor:pointer;
+}
+.cl-item:last-child{border-bottom:none;}
+.cl-check{
+  width:18px;
+  height:18px;
+  border-radius:6px;
+  border:1.5px solid #c7beb0;
+  flex-shrink:0;
+  margin-top:2px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  transition:all .2s ease;
+  font-size:10px;
+}
+.cl-item.checked .cl-check{background:var(--forest);border-color:var(--forest);color:#fff;}
+.cl-item.checked .cl-text{text-decoration:line-through;color:var(--muted);}
+.cl-text{font-size:12px;flex:1;}
+.cl-sub{font-size:10px;color:var(--muted);margin-top:2px;}
+.bag-section{display:grid;gap:10px;}
+.bag-title{font-size:14px;font-weight:700;color:var(--ink);display:flex;align-items:center;gap:7px;}
+.bag-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));}
+.bag-item{
+  background:linear-gradient(180deg,#fffefb,#fff8ef);
+  border-radius:18px;
+  padding:11px 12px;
+  display:flex;
+  align-items:flex-start;
+  gap:8px;
+}
+.bag-item .bi{font-size:16px;flex-shrink:0;margin-top:1px;}
+.bag-item .bt{font-size:12px;font-weight:700;}
+.bag-item .bd{font-size:11px;color:var(--muted);margin-top:2px;line-height:1.6;}
+.bag-warn{
+  background:linear-gradient(180deg,#fff3db,#fffdfa);
+  border-radius:18px;
+  padding:13px 14px;
+  font-size:12px;
+  color:#80581d;
+  display:flex;
+  gap:8px;
+}
+.tkt-section{display:grid;gap:12px;}
+.tkt-table{
+  background:var(--card);
+  border-radius:24px;
+  overflow:auto;
+  box-shadow:var(--shadow);
+  border:1px solid var(--line);
+}
+.tkt-header,
+.tkt-row{
+  min-width:640px;
+  display:grid;
+  grid-template-columns:1fr 96px 96px 88px;
+  gap:8px;
+}
+.tkt-header{
+  background:linear-gradient(135deg,#204558,#386d78);
+  color:#fff;
+  font-size:10px;
+  font-weight:700;
+  padding:10px 16px;
+}
+.tkt-row{
+  padding:12px 16px;
+  border-bottom:.5px solid rgba(24,48,56,.08);
+  align-items:center;
+}
+.tkt-row:last-child{border-bottom:none;}
+.tkt-row:nth-child(even){background:#fcfaf6;}
+.tkt-row.highlight{background:#fff9ef;}
+.tkt-row .tkt-price.save{color:#1d9e75;font-weight:700;}
+.tkt-spot{font-size:12px;font-weight:700;color:var(--ink);}
+.tkt-spot-sub{font-size:10px;color:var(--muted);margin-top:2px;}
+.tkt-price{font-size:12px;color:var(--ink);text-align:center;}
+.tkt-price.free{color:#1d9e75;font-weight:700;}
+.tkt-price.warn{color:#ba7517;font-weight:700;}
+.tkt-how{font-size:10px;text-align:center;}
+.pill-sm{
+  font-size:9px;
+  padding:3px 8px;
+  border-radius:999px;
+  display:inline-block;
+}
+.ps-spot{background:#f0ebe3;color:#5a4a3a;}
+.ps-kkday{background:#fde8d8;color:#8b3a1a;}
+.ps-free{background:#dff0e8;color:#1a5c3a;}
+.ps-warn{background:#fef0d0;color:#7a5010;}
+.total-box{
+  background:
+    radial-gradient(circle at top right, rgba(255,255,255,.2), transparent 25%),
+    linear-gradient(135deg,#8fbfcf,#7ea483 62%,#f1ba84 100%);
+  border-radius:28px;
+  padding:20px;
+  color:#fff;
+}
+.total-box h3{
+  font-family:"Noto Serif TC","PMingLiU","Songti TC","Yu Mincho","Hiragino Mincho ProN",serif;
+  font-size:18px;
+  margin-bottom:16px;
+}
+.total-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));}
+.total-item{
+  background:rgba(255,255,255,.14);
+  border-radius:16px;
+  padding:12px;
+}
+.total-item .ti-l{font-size:10px;opacity:.82;margin-bottom:4px;}
+.total-item .ti-v{font-size:18px;font-weight:700;line-height:1.2;}
+.total-item .ti-n{font-size:10px;opacity:.72;margin-top:3px;}
+.bb{
+  background:linear-gradient(180deg,#fffefd,#f8f5ef);
+  border-radius:18px;
+  padding:16px;
+}
+.bb-row{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  padding:9px 0;
+  border-bottom:.5px solid rgba(24,48,56,.08);
+  font-size:12px;
+}
+.bb-row:last-child{border-bottom:none;}
+.bb-cat{display:flex;align-items:center;gap:8px;}
+.bb-icon{font-size:15px;}
+.bb-name{color:var(--muted);}
+.bb-amount{font-weight:700;}
+.bb-note{font-size:10px;color:var(--muted);text-align:right;margin-top:1px;}
+.money-tip{
+  background:linear-gradient(180deg,#e4f3ea,#fbfffd);
+  border:1px solid rgba(36,89,68,.08);
+  border-radius:16px;
+  padding:12px;
+  margin-bottom:10px;
+  font-size:12px;
+  color:#245944;
+  display:flex;
+  gap:8px;
+}
+.mentai-box{
+  background:
+    radial-gradient(circle at top right, rgba(255,255,255,.18), transparent 25%),
+    linear-gradient(135deg,#ef9b62,#f3b57d);
+  border-radius:28px;
+  padding:18px;
+  color:#fff;
+}
+.mentai-box h3{
+  font-family:"Noto Serif TC","PMingLiU","Songti TC","Yu Mincho","Hiragino Mincho ProN",serif;
+  font-size:18px;
+  margin-bottom:12px;
+}
+.mentai-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));}
+.mi{
+  background:rgba(255,255,255,.14);
+  border-radius:16px;
+  padding:11px 12px;
+}
+.mi .mil{font-size:10px;opacity:.85;margin-bottom:4px;}
+.mi .miv{font-size:12px;font-weight:700;line-height:1.55;}
+.foot-note{
+  text-align:center;
+  font-size:11px;
+  color:var(--muted);
+  padding:18px 0 2px;
+  border-top:1px solid rgba(24,48,56,.08);
+  margin-top:2px;
+}
+@keyframes fadeUp{from{opacity:0;transform:translateY(14px);}to{opacity:1;transform:translateY(0);}}
+.section.active>*{animation:fadeUp .35s ease both;}
+.section.active>*:nth-child(2){animation-delay:.05s;}
+.section.active>*:nth-child(3){animation-delay:.1s;}
+.section.active>*:nth-child(4){animation-delay:.15s;}
+@media (max-width:760px){
+  nav{flex-direction:column;align-items:flex-start;}
+  .hero{
+    padding:26px 20px 22px;
+    border-radius:28px;
+    grid-template-columns:1fr;
+  }
+  .hero::before{font-size:58px;right:-8px;top:10px;}
+  .hero h1{font-size:28px;}
+  .hero-stats,
+  .must3,
+  .food-grid,
+  .hotel-grid,
+  .souvenir-grid,
+  .bag-grid,
+  .mentai-grid,
+  .fact-grid,
+  .family-grid,
+  .total-grid{grid-template-columns:1fr 1fr;}
+  .route-track{grid-template-columns:1fr 1fr;}
+  .route-track::before{display:none;}
+}
+@media (max-width:560px){
+  .section{padding:20px 14px 34px;}
+  .hero-stats,
+  .must3,
+  .food-grid,
+  .hotel-grid,
+  .souvenir-grid,
+  .bag-grid,
+  .mentai-grid,
+  .fact-grid,
+  .family-grid,
+  .total-grid{grid-template-columns:1fr;}
+  .route-track{grid-template-columns:1fr;}
+  .day-header{padding:16px;}
+  .day-body.open{padding:2px 16px 18px;}
+  .bb-row{align-items:flex-start;flex-direction:column;}
+  .notice,.spotlight,.cs-ok,.cs-warn,.bb,.mentai-box,.total-box{padding:16px;}
+}
+</style>
+</head>
+<body>
+<nav>
+  <div class="nav-logo">🗾 福岡相見歡</div>
+  <div class="nav-links">
+    <button class="active" onclick="show('home')">總覽</button>
+    <button onclick="show('itinerary')">行程</button>
+    <button onclick="show('food')">美食</button>
+    <button onclick="show('ticket')">票價</button>
+    <button onclick="show('hotel')">住宿</button>
+    <button onclick="show('luggage')">行李</button>
+    <button onclick="show('budget')">預算</button>
+  </div>
+</nav>
+
+<!-- ===== HOME ===== -->
+<div id="home" class="section active">
+  <div class="hero">
+    <div>
+      <div class="hero-badge">2026 年 6 月 3–7 日 ✦ 福岡親子旅行手帳</div>
+      <h1>福岡相見歡<br>親子旅行手帳</h1>
+      <p>5大3小 · 五天四夜 · D2 起開始自駕 · 只搬一次行李。整體節奏以溫暖、順線、親子友善為主，像翻一本清爽好讀的旅行手帳。</p>
+      <div class="hero-stats">
+        <div class="hs"><div class="v">8</div><div class="l">旅遊人數</div></div>
+        <div class="hs"><div class="v">5D4N</div><div class="l">行程天數</div></div>
+        <div class="hs"><div class="v">560</div><div class="l">總里程 km</div></div>
+        <div class="hs"><div class="v">1次</div><div class="l">搬行李</div></div>
+      </div>
+    </div>
+    <div class="hero-journal">
+      <div class="journal-card">
+        <div class="journal-eyebrow">旅程摘要</div>
+        <div class="journal-title">先飛進市區，再慢慢開始玩</div>
+        <div class="journal-body">第一天不在機場取車，先用機場巴士或預約計程車進博多，讓全家用比較舒服的步調開場。</div>
+      </div>
+      <div class="journal-card">
+        <div class="journal-eyebrow">親子備忘</div>
+        <div class="journal-list">
+          <div>✈️ D1 `09:35` 台灣出發，`13:05` 抵達福岡</div>
+          <div>🦁 D4 非洲野生動物園建議 `08:50` 前抵達</div>
+          <div>🛫 D5 `14:15` 福岡起飛，最後一天只留精簡採購</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="spotlight">
+    <div class="section-kicker">已核對重點 · 2026-05-12</div>
+    <div class="section-lead">先把最容易弄錯的地方釘住，家人討論時就不會一直被舊資訊打斷。</div>
+    <div class="fact-grid">
+      <div class="fact-card">
+        <div class="fact-tag">明太法國麵包</div>
+        <div class="fact-title">目前查無官方線上預約頁</div>
+        <div class="fact-body">YAMAYA BASE（やまや門市）官方只公開門市電話與庫存請直接洽店資訊；若想保留，建議先打 092-292-0080 問當日出爐與留貨可能。</div>
+      </div>
+      <div class="fact-card">
+        <div class="fact-tag">非洲野生動物園</div>
+        <div class="fact-title">6/6（週六）以現場先到先買為主</div>
+        <div class="fact-body">African Safari（九州自然動物園）只有平日下午部分叢林巴士開放網路預約；你們這天是週六，重點是提早到場，不是先上網搶。</div>
+      </div>
+      <div class="fact-card">
+        <div class="fact-tag">安全座椅</div>
+        <div class="fact-title">法律 6 歲以下強制，日本汽車聯盟 JAF 建議未滿 150cm</div>
+        <div class="fact-body">法規上可不加訂，但若孩子身高仍在 150cm 以下，自備或加租增高墊會更安心。</div>
+      </div>
+    </div>
+  </div>
+  <div class="notice">
+    <div class="notice-title">⚡ 出發前必辦事項</div>
+    <div class="notice-item">元祖本吉屋目前仍是<strong>電話訂位</strong>，本店 <strong>0944-72-6155</strong>；建議 D3 午餐先卡 13:30，出發前 2 週打去最穩。</div>
+    <div class="notice-item">由布院旅館預訂「一泊二食」，告知有<strong>3 位小朋友</strong>，確認兒童替換餐點與是否可去除生食</div>
+    <div class="notice-item">租車可不加訂兒童座椅，但若孩子<strong>未滿 150cm</strong>，建議家人再評估是否自備或加租<strong>增高墊（Booster Seat）</strong>。</div>
+    <div class="notice-item">African Safari（九州自然動物園） 的<strong>平日下午部分班次</strong>才可網路預約；你們是 <strong>2026 年 6 月 6 日（週六）</strong>，請改採早到現場搶票策略。</div>
+    <div class="notice-item">YAMAYA BASE 明太法國麵包目前<strong>未查到官方公開預約頁</strong>，可先電話詢問當日庫存與是否可留貨：<strong>092-292-0080</strong></div>
+    <div class="notice-item">確認由布院旅館大型廂型車停車位，以及 D5 <strong>退房（Check-out）</strong> 時間</div>
+  </div>
+  <div class="sec-title">行程速覽</div>
+  <div class="pill-row">
+    <div class="pill">🌊 D1 6/3 機場進市區</div>
+    <div class="pill">🏯 D2 6/4 小倉＋門司港</div>
+    <div class="pill">⛩️ D3 6/5 太宰府→柳川→由布院</div>
+    <div class="pill">🦁 D4 6/6 非洲野生動物園＋金鱗湖</div>
+    <div class="pill">✈️ D5 6/7 由布院→機場返台</div>
+  </div>
+  <div class="spotlight route-map">
+    <div class="section-kicker">自駕路線</div>
+    <div class="sec-title">五日自駕路線地圖</div>
+    <div class="section-lead">把每天的重點停靠點先排成一條線，閱讀時會像在看旅程動線，而不是一大塊資訊表。</div>
+    <div class="route-track">
+      <div class="route-stop">
+        <div class="route-dot"></div>
+        <div class="route-card">
+          <div class="route-day">第 1 天</div>
+          <div class="route-place">福岡市區</div>
+          <div class="route-note">國際線落地後先進博多，運河城、中洲、博多 MING 商場宵夜，第一天不急著開車。</div>
+        </div>
+      </div>
+      <div class="route-stop">
+        <div class="route-dot"></div>
+        <div class="route-card">
+          <div class="route-day">第 2 天</div>
+          <div class="route-place">小倉 → 門司港</div>
+          <div class="route-note">北上日歸看城、逛市場、吃燒咖哩，傍晚回福岡過夜。</div>
+        </div>
+      </div>
+      <div class="route-stop">
+        <div class="route-dot"></div>
+        <div class="route-card">
+          <div class="route-day">第 3 天</div>
+          <div class="route-place">太宰府 → 柳川 → 由布院</div>
+          <div class="route-note">唯一換宿日，把參拜、遊船與鰻魚飯串成一路，下午直上由布院。</div>
+        </div>
+      </div>
+      <div class="route-stop">
+        <div class="route-dot"></div>
+        <div class="route-card">
+          <div class="route-day">第 4 天</div>
+          <div class="route-place">非洲野生動物園 → 金鱗湖</div>
+          <div class="route-note">一早衝九州自然動物園，下午回到由布院慢慢散步，節奏張弛比較舒服。</div>
+        </div>
+      </div>
+      <div class="route-stop">
+        <div class="route-dot"></div>
+        <div class="route-card">
+          <div class="route-day">第 5 天</div>
+          <div class="route-place">由布院 → 博多 → 機場</div>
+          <div class="route-note">早出發、短採購、準時還車回國，把最後一天的壓力壓到最低。</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="spotlight">
+    <div class="section-kicker">親子提醒</div>
+    <div class="sec-title">親子友善小提醒</div>
+    <div class="family-grid">
+      <div class="family-note">
+        <div class="family-title">第一天走輕鬆模式</div>
+        <div class="family-body">落地後先進市區、先放行李，不把抵達日塞成景點衝刺日，孩子和長輩都比較穩。</div>
+      </div>
+      <div class="family-note">
+        <div class="family-title">野生動物園早到比早訂重要</div>
+        <div class="family-body">你們是週六造訪，重點不是線上預約，而是提早抵達、先處理叢林巴士與入園節奏。</div>
+      </div>
+      <div class="family-note">
+        <div class="family-title">回程日只留必要採購</div>
+        <div class="family-body">班機 `14:15` 起飛，最後一天不排拉麵正餐或完整老街散步，只保留最值得買的伴手禮。</div>
+      </div>
+    </div>
+  </div>
+  <div class="sec-title">兒童座椅確認 <span class="upd">✓ 已更新</span></div>
+  <div class="cs-ok">
+    <div class="cs-title">✅ 法規面：6 歲以上不屬強制加訂範圍</div>
+    <div class="cs-body">日本道路交通法強制年齡是 <strong>6 歲未滿</strong>。若這次同行的 3 位小朋友都已滿 6 歲，租車公司層面原則上可不加訂兒童座椅；若其中有人未滿 6 歲，則仍需依法準備。</div>
+  </div>
+  <div class="cs-warn">
+    <div class="cs-title">⚠️ 日本汽車聯盟 JAF 安全建議（非強制）</div>
+    <div class="cs-body">JAF 已在 2024 年把建議基準更新為 <strong>身高未滿 150cm</strong>。如果安全帶會壓到頸部或腹部，仍建議使用增高墊；實際上可依 3 位小朋友的身高逐一判斷是否需要。</div>
+  </div>
+  <div class="sec-title">住宿安排</div>
+  <div class="hotel-grid">
+    <div class="hotel-card">
+      <div class="hotel-night" style="color:#1e4a7a;">第 1–2 晚 ✦ 福岡</div>
+      <div class="hotel-name">博多/天神周邊飯店</div>
+      <div class="hotel-area">📍 博多站 5 分鐘圈</div>
+      <div class="hotel-features"><span class="hf">停車場確認</span><span class="hf">8人同樓層</span><span class="hf">博多 MING 步行圈</span></div>
+    </div>
+    <div class="hotel-card">
+      <div class="hotel-night" style="color:#2a6b5c;">第 3–4 晚 ✦ 由布院</div>
+      <div class="hotel-name">由布院梅園 GARDEN RESORT（花園度假旅館）</div>
+      <div class="hotel-area">📍 金鱗湖步行圈</div>
+      <div class="hotel-features"><span class="hf">露天溫泉</span><span class="hf">含早晚餐</span><span class="hf">中文服務</span><span class="hf">免費停車</span></div>
+    </div>
+  </div>
+  <div class="sec-title">三大必吃提醒</div>
+  <div class="must3">
+    <div class="must-card"><div class="must-label">D1 入住後</div><div class="must-icon">🍗</div><div class="must-name">努努雞</div><div class="must-where">博多站 MING 1F</div><div class="must-when">下午前去搶</div></div>
+    <div class="must-card"><div class="must-label">D1 或 D5</div><div class="must-icon">🍮</div><div class="must-name">西通りプリン（西通布丁）</div><div class="must-where">博多站 MING 1F</div><div class="must-when">¥400〜500</div></div>
+    <div class="must-card"><div class="must-label">D5 返程</div><div class="must-icon">🥖</div><div class="must-name">明太子法國麵包</div><div class="must-where">YAMAYA BASE／博多 MING</div><div class="must-when">先電洽庫存 092-292-0080</div></div>
+  </div>
+  <div class="foot-note">全程資料由路線・美食・住宿・行李・財務・票務六位代理整合製作 v3.0</div>
+</div>
+
+<!-- ===== ITINERARY ===== -->
+<div id="itinerary" class="section">
+  <div class="sec-title">五天四夜完整行程</div>
+  <div class="section-intro">
+    <div class="section-kicker">行程備註</div>
+    <p>這次不是一落地就開車，而是 <strong>D1 先進福岡市區、D2 早上再取車</strong>。這樣第一天最輕鬆，後面幾天的自駕節奏也會更順。</p>
+  </div>
+  <div class="day-card">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num d1"><div class="dn">D1</div><div class="dd">6/3</div></div>
+      <div class="day-info"><div class="day-title">福岡抵達日 — 進市區後輕鬆散步</div><div class="day-sub">國際線落地 → 接駁進博多 → 運河城 → 中洲屋台 → MING 宵夜</div></div>
+      <div class="day-arrow">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="tl">
+        <div class="tl-item"><div class="tl-time">09:35（台灣）→ 13:05（日本）</div><div class="tl-name">🛬 抵達福岡空港國際線</div><div class="tl-desc">第一天<strong>不在機場取車</strong>。抓 13:05–14:00 完成入境、領行李與整隊，節奏會比較從容。</div><div class="tags"><span class="tag t-tip">先進市區再開始玩</span></div></div>
+        <div class="tl-item"><div class="tl-time">14:00–14:40</div><div class="tl-name">🚌 機場→博多市區交通</div><div class="tl-desc">往返機場這段是 <strong>4 大 3 小</strong>。若想最省力，建議先預約 <strong>1 台 Jumbo Taxi（大型計程車）</strong> 直達飯店；若行李件數較多，也可改成 <strong>2 台一般計程車</strong>。想省預算則可搭國際線直達博多站巴士，約 18 分鐘，成人 ¥400 / 兒童 ¥200。</div><div class="tags"><span class="tag t-book">7人建議先看行李量決定</span><span class="tag t-kids">直達飯店最省轉乘</span></div></div>
+        <div class="tl-item"><div class="tl-time">14:45–15:20</div><div class="tl-name">🏨 飯店寄放行李／辦理入住（Check-in）</div><div class="tl-desc">先把大件行李放下，第一天下午改成純市區散步模式，不塞太滿。</div></div>
+        <div class="tl-item"><div class="tl-time">15:30–17:30</div><div class="tl-name">🛍️ 博多運河城</div><div class="tl-desc">親子購物、水舞表演整點開演。若機上沒吃飽，可在 B1–3F 補一餐或點心。</div><div class="tags"><span class="tag t-kids">兒童遊樂設施</span><span class="tag t-food">下午茶 / 早晚餐緩衝</span></div></div>
+        <div class="tl-item drive"><div class="tl-drive">🚗 <strong>運河城→中洲</strong> 步行5分</div></div>
+        <div class="tl-item"><div class="tl-time">18:30–20:30</div><div class="tl-name">🏮 中洲屋台晚餐</div><div class="tl-desc">清流公園屋台，推薦「司」或「武ちゃん」（可帶小孩）。豚骨拉麵・一口餃子・牛雜鍋。</div><div class="tags"><span class="tag t-warn">18:30後開攤</span><span class="tag t-warn">現金準備</span></div></div>
+        <div class="tl-item"><div class="tl-time">回飯店後</div><div class="tl-name">🍗🍮🥖 博多 MING 宵夜三重奏</div><div class="tl-desc">博多站 MING 1F：努努雞（冷吃！勿加熱）＋西通りプリン（西通布丁）＋ YAMAYA BASE 明太法國。若想保險，D1 先打 092-292-0080 問 D5 是否可留貨。</div><div class="tags"><span class="tag t-warn">努努雞下午可能售完，早去</span><span class="tag t-book">明太法國先問庫存</span></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="day-card">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num d2"><div class="dn">D2</div><div class="dd">6/4</div></div>
+      <div class="day-info"><div class="day-title">小倉＋門司港 日歸</div><div class="day-sub">行李留飯店 · 博多取車後北上 · 傍晚返回福岡</div></div>
+      <div class="day-arrow">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="tl">
+        <div class="tl-item"><div class="tl-time">08:00</div><div class="tl-name">🏨 行李寄存，輕裝日歸</div><div class="tl-desc">第二天才正式開始自駕，今天把大件行李留在飯店，北上回來再入住就好。</div></div>
+        <div class="tl-item"><div class="tl-time">08:10–08:30</div><div class="tl-name">🚗 博多站周邊取車</div><div class="tl-desc">建議在博多站或祇園周邊門市取車，直接上九州道會比較順，也不用第一天就在機場處理租車。</div><div class="tags"><span class="tag t-tip">D2 才開始正式自駕</span></div></div>
+        <div class="tl-item drive"><div class="tl-drive">🚗 <strong>博多→小倉城（九州道）</strong> 約 1hr 10min / 80km｜08:40 出發</div></div>
+        <div class="tl-item"><div class="tl-time">09:50–11:00</div><div class="tl-name">🏯 小倉城</div><div class="tl-desc">天守閣開放 09:00。護城河散步，兒童可看武士展示；2026/4/1 起票價已調整。</div><div class="tags"><span class="tag t-food">大人¥500｜中高生¥300｜小學生¥150</span></div></div>
+        <div class="tl-item drive"><div class="tl-drive">🚗 <strong>小倉城→旦過市場</strong> 步行10分</div></div>
+        <div class="tl-item"><div class="tl-time">11:10–12:30</div><div class="tl-name">🥢 旦過市場 邊走邊吃午餐</div><div class="tl-desc">必吃：かまぼこカナッペ（魚板小點）・大學丼・ぬかみそだき（米糠燉魚）。現金為主。</div><div class="tags"><span class="tag t-kids">邊走邊吃，小孩多半會喜歡</span><span class="tag t-warn">現金</span></div></div>
+        <div class="tl-item drive"><div class="tl-drive">🚗 <strong>旦過市場→門司港</strong> 約 15min / 7km</div></div>
+        <div class="tl-item"><div class="tl-time">13:00–16:30</div><div class="tl-name">⚓ 門司港懷舊區</div><div class="tl-desc">紅磚建築免費散步。必吃：燒咖哩（現場點，¥900〜）。全區超 30 間燒咖哩店，可分食比較。</div><div class="tags"><span class="tag t-tip">懷舊街道免費</span><span class="tag t-food">燒咖哩¥900〜</span><span class="tag t-kids">玩水廣場</span></div></div>
+        <div class="tl-item drive"><div class="tl-drive">🚗 <strong>門司港→博多（九州道）</strong> 約 1hr 10min / 80km｜16:45 出發</div></div>
+        <div class="tl-item"><div class="tl-time">約 18:00</div><div class="tl-name">🍲 博多水炊き 晚餐</div><div class="tl-desc">「博多 水たき 濱田屋」清淡雞湯底，兒童友善。</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="day-card">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num d3"><div class="dn">D3</div><div class="dd">6/5</div></div>
+      <div class="day-info"><div class="day-title">太宰府＋柳川 → 換宿由布院</div><div class="day-sub">⚠️ 今天帶行李 · 全程唯一換宿日</div></div>
+      <div class="day-arrow">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="tl">
+        <div class="tl-item"><div class="tl-time">08:00前</div><div class="tl-name">🧳 退房（Check-out）後行李上車</div><div class="tl-desc">全程唯一換宿動作，今天直奔由布院不回頭。</div><div class="tags"><span class="tag t-warn">⚠️ 最重要排程日，15:00前離開柳川</span></div></div>
+        <div class="tl-item drive"><div class="tl-drive">🚗 <strong>博多→太宰府天滿宮</strong> 約 30min / 20km｜08:30 出發</div></div>
+        <div class="tl-item"><div class="tl-time">09:00–11:00</div><div class="tl-name">⛩️ 太宰府天滿宮</div><div class="tl-desc">參拜學問之神，祈求課業。隈研吾星巴克必拍。表參道現烤梅枝餅（¥130）邊走邊吃。</div><div class="tags"><span class="tag t-tip">本殿免費</span><span class="tag t-food">梅枝餅¥130</span></div></div>
+        <div class="tl-item drive"><div class="tl-drive">🚗 <strong>太宰府→柳川</strong> 約 40min / 30km</div></div>
+        <div class="tl-item"><div class="tl-time">11:50–13:20</div><div class="tl-name">🚤 柳川遊船（松月乘船場）</div><div class="tl-desc">標準乘合船約 60 分鐘，開車可直達松月乘船場，現場購票最彈性。小孩有救生衣，安全感足夠。</div><div class="tags"><span class="tag t-food">大人¥2,200｜兒童¥1,100</span><span class="tag t-tip">自駕現場買最彈性</span></div></div>
+        <div class="tl-item"><div class="tl-time">13:30–14:30</div><div class="tl-name">🐟 元祖本吉屋 鰻魚蒸籠飯</div><div class="tl-desc">1681 年創業，官方目前仍僅受理電話訂位：<strong>0944-72-6155</strong>。主力餐點價格已較舊版上修，抓 <strong>¥4,800 起</strong> 比較安全。</div><div class="tags"><span class="tag t-warn">⚠️ 務必提前訂位！</span></div></div>
+        <div class="tl-item drive"><div class="tl-drive">🚗 <strong>柳川→由布院（大分道）</strong> 約 1hr 30min / 110km｜15:00 出發</div></div>
+        <div class="tl-item"><div class="tl-time">約 16:30</div><div class="tl-name">♨️ 由布院旅館辦理入住（Check-in）</div><div class="tl-desc">連住2晚。行李放定不再動！享用溫泉＋旅館晚餐。</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="day-card">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num d4"><div class="dn">D4</div><div class="dd">6/6</div></div>
+      <div class="day-info"><div class="day-title">非洲野生動物園 ＋ 由布院金鱗湖</div><div class="day-sub">⚠️ 2026/6/6（週六）以現場先到先買為主，建議 08:50 前抵達</div></div>
+      <div class="day-arrow">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="tl">
+        <div class="tl-item"><div class="tl-time">07:00</div><div class="tl-name">🍳 旅館早餐後出發</div></div>
+        <div class="tl-item drive"><div class="tl-drive">🚗 <strong>由布院→九州自然動物園</strong> 約 30-40min / 30km｜08:10 出發</div></div>
+        <div class="tl-item"><div class="tl-time">08:50–14:30</div><div class="tl-name">🦁 九州自然動物園 African Safari（非洲野生動物園）</div><div class="tl-desc">官方 3–10 月為 09:15 開園、08:50 開始受理入場。你們這天是週六，多數叢林巴士仍是當日先到先買；入園後先決定巴士，再安排自駕遊園與小動物互動。</div><div class="tags"><span class="tag t-warn">⚠️ 週六旺季！08:50 前到場</span><span class="tag t-food">入園 大人¥2,600｜4歲〜國中¥1,500</span><span class="tag t-kids">叢林巴士 4歲以上均一價 ¥1,500</span></div></div>
+        <div class="tl-item drive"><div class="tl-drive">🚗 <strong>非洲野生動物園→由布院金鱗湖</strong> 約 30-40min / 30km</div></div>
+        <div class="tl-item"><div class="tl-time">15:30–17:00</div><div class="tl-name">🏞️ 金鱗湖＋湯之坪街道</div><div class="tl-desc">傍晚最美。必吃：金賞コロッケ（可樂餅，¥170 現炸）・B-speak 蛋糕捲・由布まぶし豊後牛まぶし（豐後牛拌飯）。</div><div class="tags"><span class="tag t-tip">金鱗湖免費</span><span class="tag t-food">可樂餅 ¥170</span></div></div>
+        <div class="tl-item"><div class="tl-time">18:30後</div><div class="tl-name">♨️ 旅館溫泉＋懷石晚餐</div><div class="tl-desc">由布院連住第2晚，露天溫泉泡飽，告知旅館兒童需求。</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="day-card">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num d5"><div class="dn">D5</div><div class="dd">6/7</div></div>
+      <div class="day-info"><div class="day-title">由布院早發 → 機場返台</div><div class="day-sub">14:15 福岡起飛 · 回程日不排正餐景點 · 只留精簡採購</div></div>
+      <div class="day-arrow">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="tl">
+        <div class="tl-item"><div class="tl-time">07:00</div><div class="tl-name">🍳 旅館最後早餐</div><div class="tl-desc">今天是回程日，建議用「早吃、早收、早出發」模式，避免後段全程趕車。</div></div>
+        <div class="tl-item"><div class="tl-time">08:00–08:40</div><div class="tl-name">🧳 退房（Check-out）＋ 超短版老街散步</div><div class="tl-desc">如果大家體力 OK，只留 30–40 分鐘在由布院老街買最後的小點或麵包；不建議再排完整逛街。</div></div>
+        <div class="tl-item drive"><div class="tl-drive">🚗 <strong>由布院→博多站（大分道→九州道）</strong> 約 1hr 45min / 130km｜08:45 出發</div></div>
+        <div class="tl-item"><div class="tl-time">10:40–11:20</div><div class="tl-name">🦑 博多站精簡採購</div><div class="tl-desc">只做高效率伴手禮採購：博多 DEITOS（博多車站商場） 的明太子、博多 MING 的明太法國與布丁。這段不建議再安排拉麵正餐，時間會太緊。</div><div class="tags"><span class="tag t-warn">採購以 30–40 分鐘為上限</span><span class="tag t-book">先確認想買的店</span></div></div>
+        <div class="tl-item drive"><div class="tl-drive">🚗 <strong>博多站→福岡空港還車</strong> 約 10min / 4km｜11:20 出發</div></div>
+        <div class="tl-item"><div class="tl-time">11:35–12:15</div><div class="tl-name">✈️ 還車＋辦理報到（Check-in）</div><div class="tl-desc">還車→接駁到航廈→行李託運。你們的班機是 <strong>14:15 自福岡起飛</strong>，建議最晚 12:15 前完成報到進入出境節奏。</div><div class="tags"><span class="tag t-warn">國際線至少提前 2 小時</span></div></div>
+        <div class="tl-item"><div class="tl-time">14:15（日本）→ 15:45（台灣）</div><div class="tl-name">🛫 福岡出發，返回台灣</div><div class="tl-desc">回程時段很早，最後一天請把重點放在準時、順線和不慌張。</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="foot-note">路線代理製作 · 全程自駕 · 總行車時間約 10 小時</div>
+</div>
+
+<!-- ===== FOOD ===== -->
+<div id="food" class="section">
+  <div class="sec-title">每日美食地圖</div>
+  <div class="section-intro">
+    <div class="section-kicker">美食與伴手禮</div>
+    <p>把旅途中值得吃的現場美食，和適合帶回家的伴手禮分開整理，找資訊會更快。</p>
+  </div>
+  <div class="must3">
+    <div class="must-card"><div class="must-label">D1 入住後</div><div class="must-icon">🍗</div><div class="must-name">努努雞</div><div class="must-where">博多 MING 1F</div><div class="must-when">下午去搶</div></div>
+    <div class="must-card"><div class="must-label">D1/D5</div><div class="must-icon">🍮</div><div class="must-name">西通りプリン（西通布丁）</div><div class="must-where">博多 MING 1F</div><div class="must-when">¥400〜</div></div>
+    <div class="must-card"><div class="must-label">D5 返程</div><div class="must-icon">🥖</div><div class="must-name">明太子法國麵包</div><div class="must-where">YAMAYA BASE（やまや門市）</div><div class="must-when">先問庫存再衝</div></div>
+  </div>
+  <div class="food-grid">
+    <div class="food-card"><div class="food-day">D1 晚餐</div><div class="food-icon">🏮</div><div class="food-name">中洲屋台街</div><div class="food-shop">那珂川沿清流公園</div><div class="food-price">¥2,000〜3,000/人</div><div class="food-note">「司」明太天婦羅・「武ちゃん」一口餃子，可帶小孩。18:30後開攤，現金。</div></div>
+    <div class="food-card"><div class="food-day">D2 午餐</div><div class="food-icon">🥢</div><div class="food-name">旦過市場邊走邊吃（食べ歩き）</div><div class="food-shop">小倉北區魚町</div><div class="food-price">¥500〜1,000/人</div><div class="food-note">かまぼこカナッペ（魚板小點）・大學丼・ぬかみそだき（米糠燉魚）・旦過うどん。現金準備。</div></div>
+    <div class="food-card"><div class="food-day">D2 下午</div><div class="food-icon">🍛</div><div class="food-name">門司港燒咖哩</div><div class="food-shop">伽哩本舗（昭和30年起源）</div><div class="food-price">¥900〜1,500/人</div><div class="food-note">焗烤咖哩飯，全區30間各有風味。可2人點不同口味分享比較。</div></div>
+    <div class="food-card"><div class="food-day">D3 點心</div><div class="food-icon">🌸</div><div class="food-name">太宰府梅枝餅</div><div class="food-shop">表參道「かさの家」創業大正5年</div><div class="food-price">¥130〜150/個</div><div class="food-note">現烤最香，紅豆內餡糯米外皮。全家一人一顆邊拜邊吃，份量剛剛好。</div></div>
+    <div class="food-card"><div class="food-day">D3 午餐⭐</div><div class="food-icon">🐟</div><div class="food-name">元祖本吉屋 鰻魚蒸籠飯</div><div class="food-shop">柳川市旭町69</div><div class="food-price">主力餐點約 ¥4,800 起</div><div class="food-note">1681 年創業。官方目前仍僅接受電話訂位：0944-72-6155，建議至少提前 2 週。</div></div>
+    <div class="food-card"><div class="food-day">D4 下午茶</div><div class="food-icon">🧇</div><div class="food-name">湯之坪邊走邊吃（食べ歩き）</div><div class="food-shop">由布院金鱗湖周邊</div><div class="food-price">¥300〜800/人</div><div class="food-note">金賞コロッケ（可樂餅）¥170・B-speak 蛋糕捲・由布まぶし豊後牛まぶし（豐後牛拌飯）¥3,200。</div></div>
+    <div class="food-card"><div class="food-day">D3·D4 晚餐</div><div class="food-icon">♨️</div><div class="food-name">由布院旅館懷石料理</div><div class="food-shop">含入方案</div><div class="food-price">旅館含入</div><div class="food-note">豊後牛（豐後牛）・山菜・大分地雞。告知旅館兒童人數，確認兒童替換餐點。</div></div>
+    <div class="food-card"><div class="food-day">D5 回程前</div><div class="food-icon">🛍️</div><div class="food-name">博多站精簡採購</div><div class="food-shop">博多 MING / 博多 DEITOS 商場</div><div class="food-price">以伴手禮購物為主</div><div class="food-note">最後一天不再安排拉麵正餐，改成高效率補貨：明太子、布丁、明太法國與少量車上點心。</div></div>
+  </div>
+  <div class="sec-title">伴手禮推薦</div>
+  <div class="souvenir-grid">
+    <div class="souvenir-card"><div class="souvenir-icon">🥖</div><div class="souvenir-name">YAMAYA 明太法國</div><div class="souvenir-when">D1 詢問 / D5 取貨最穩</div><div class="souvenir-note">目前沒有看到官方公開線上預約頁，建議先電洽 <strong>092-292-0080</strong> 確認當日出爐與留貨可能。</div></div>
+    <div class="souvenir-card"><div class="souvenir-icon">🍮</div><div class="souvenir-name">西通りプリン（西通布丁）</div><div class="souvenir-when">博多站順手買最輕鬆</div><div class="souvenir-note">適合第一天當宵夜，也適合回程前補一盒。口味多、外盒好看，是很討喜的甜點伴手禮。</div></div>
+    <div class="souvenir-card"><div class="souvenir-icon">🦑</div><div class="souvenir-name">明太子冷藏伴手禮</div><div class="souvenir-when">D5 最後採買</div><div class="souvenir-note">推薦在博多站集中採購，搭配保冷袋託運。加工水產品可攜帶，但記得控制總量並主動申報。</div></div>
+  </div>
+  <div class="mentai-box">
+    <h3>🦑 明太子採購最終攻略（D5 返程）</h3>
+    <div class="mentai-grid">
+      <div class="mi"><div class="mil">採購地點</div><div class="miv">博多 DEITOS 與 MING 商場（D5 博多站）</div></div>
+      <div class="mi"><div class="mil">推薦品牌</div><div class="miv">ふくや（福屋）・やまや（山屋）・稚加榮</div></div>
+      <div class="mi"><div class="mil">明太法國預約狀態</div><div class="miv">官方未公開線上預約方式；先打 092-292-0080 問當日庫存與可否留貨</div></div>
+      <div class="mi"><div class="mil">帶回台灣</div><div class="miv">加工水產品可攜帶，但屬農畜水產品總量管理；入境時請主動申報並留意 6kg 限量</div></div>
+    </div>
+  </div>
+  <div class="foot-note">美食代理製作</div>
+</div>
+
+<!-- ===== TICKET ===== -->
+<div id="ticket" class="section">
+  <div class="sec-title">景點票價完整資訊 <span class="upd">✓ 已更新 2026</span></div>
+
+  <div class="cs-ok" style="margin-bottom:16px;">
+    <div class="cs-title">💡 購票策略總結</div>
+    <div class="cs-body">全程自駕，<strong>多數景點現場購票最彈性</strong>。KKday/Klook 的太宰府柳川套票含電車票，自駕族不需要。African Safari（九州自然動物園） 的叢林巴士只有<strong>平日下午部分班次</strong>可網路預約，6/6 週六仍以現場先到先買為主。</div>
+  </div>
+
+  <div class="tkt-section">
+    <div class="tkt-table">
+      <div class="tkt-header">
+        <div>景點</div>
+        <div style="text-align:center">大人票價</div>
+        <div style="text-align:center">兒童票價</div>
+        <div style="text-align:center">購票方式</div>
+      </div>
+
+      <!-- D1 -->
+      <div class="tkt-row" style="background:#f0f4fb;">
+        <div><div class="tkt-spot">D1 · 博多運河城</div></div>
+        <div class="tkt-price free">免費</div>
+        <div class="tkt-price free">免費</div>
+        <div class="tkt-how"><span class="pill-sm ps-free">入場免費</span></div>
+      </div>
+
+      <!-- D2 -->
+      <div class="tkt-row" style="background:#f0f7f4;">
+        <div><div class="tkt-spot">D2 · 小倉城 天守閣</div><div class="tkt-spot-sub">2026/4/1 起已調整票價</div></div>
+        <div class="tkt-price">¥500</div>
+        <div class="tkt-price">¥150〜300</div>
+        <div class="tkt-how"><span class="pill-sm ps-spot">現場購票</span></div>
+      </div>
+      <div class="tkt-row">
+        <div><div class="tkt-spot">D2 · 旦過市場</div></div>
+        <div class="tkt-price free">免費入場</div>
+        <div class="tkt-price free">免費入場</div>
+        <div class="tkt-how"><span class="pill-sm ps-free">各攤現場付</span></div>
+      </div>
+      <div class="tkt-row">
+        <div><div class="tkt-spot">D2 · 門司港懷舊區</div><div class="tkt-spot-sub">街道散步全免費</div></div>
+        <div class="tkt-price free">免費</div>
+        <div class="tkt-price free">免費</div>
+        <div class="tkt-how"><span class="pill-sm ps-free">無需購票</span></div>
+      </div>
+      <div class="tkt-row">
+        <div><div class="tkt-spot">D2 · 門司港 展望台（可選）</div><div class="tkt-spot-sub">非必要，可跳過</div></div>
+        <div class="tkt-price">¥300</div>
+        <div class="tkt-price">¥150</div>
+        <div class="tkt-how"><span class="pill-sm ps-spot">現場</span></div>
+      </div>
+
+      <!-- D3 -->
+      <div class="tkt-row" style="background:#fdf8f0;">
+        <div><div class="tkt-spot">D3 · 太宰府天滿宮</div><div class="tkt-spot-sub">本殿參拜免費</div></div>
+        <div class="tkt-price free">免費</div>
+        <div class="tkt-price free">免費</div>
+        <div class="tkt-how"><span class="pill-sm ps-free">無需購票</span></div>
+      </div>
+      <div class="tkt-row">
+        <div><div class="tkt-spot">D3 · 太宰府 寶物殿（可選）</div></div>
+        <div class="tkt-price">¥500</div>
+        <div class="tkt-price">¥100</div>
+        <div class="tkt-how"><span class="pill-sm ps-spot">現場</span></div>
+      </div>
+      <div class="tkt-row highlight">
+        <div><div class="tkt-spot">D3 · 柳川遊船 🚤</div><div class="tkt-spot-sub">松月乘船場目前成人 2,200 / 兒童 1,100</div></div>
+        <div class="tkt-price">¥2,200</div>
+        <div class="tkt-price">¥1,100</div>
+        <div class="tkt-how"><span class="pill-sm ps-spot">現場購票</span></div>
+      </div>
+
+      <!-- D4 -->
+      <div class="tkt-row" style="background:#fdf0ec;">
+        <div><div class="tkt-spot">D4 · African Safari 入園（非洲野生動物園）🦁</div><div class="tkt-spot-sub">高中生以上成人 / 4歲〜國中兒童</div></div>
+        <div class="tkt-price">¥2,600</div>
+        <div class="tkt-price">¥1,500</div>
+        <div class="tkt-how"><span class="pill-sm ps-spot">現場購票</span></div>
+      </div>
+      <div class="tkt-row highlight">
+        <div><div class="tkt-spot">D4 · 叢林巴士 🦁⭐</div><div class="tkt-spot-sub">平日下午部分班次可預約；你們這天 6/6 週六以現場搶票為主</div></div>
+        <div class="tkt-price warn">¥1,500</div>
+        <div class="tkt-price warn">¥1,500</div>
+        <div class="tkt-how"><span class="pill-sm ps-warn">現場限量</span></div>
+      </div>
+      <div class="tkt-row">
+        <div><div class="tkt-spot">D4 · 由布院金鱗湖</div></div>
+        <div class="tkt-price free">免費</div>
+        <div class="tkt-price free">免費</div>
+        <div class="tkt-how"><span class="pill-sm ps-free">無需購票</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec-title">8人費用試算（5大3小）<span class="upd">✓ 含兒童優惠</span></div>
+  <div class="bb">
+    <div class="bb-row">
+      <div class="bb-cat"><div class="bb-icon">🏯</div><div><div style="font-size:12px;font-weight:500;">小倉城</div><div class="bb-name">5大×¥500＋3小×¥150（若皆為小學生）</div></div></div>
+      <div style="text-align:right"><div class="bb-amount">¥2,950</div></div>
+    </div>
+    <div class="bb-row">
+      <div class="bb-cat"><div class="bb-icon">🚤</div><div><div style="font-size:12px;font-weight:500;">柳川遊船</div><div class="bb-name">5大×¥2,200＋3小×¥1,100</div></div></div>
+      <div style="text-align:right"><div class="bb-amount">¥14,300</div></div>
+    </div>
+    <div class="bb-row">
+      <div class="bb-cat"><div class="bb-icon">🦁</div><div><div style="font-size:12px;font-weight:500;">非洲野生動物園入園</div><div class="bb-name">5大×¥2,600＋3小×¥1,500</div></div></div>
+      <div style="text-align:right"><div class="bb-amount">¥17,500</div></div>
+    </div>
+    <div class="bb-row">
+      <div class="bb-cat"><div class="bb-icon">🦁</div><div><div style="font-size:12px;font-weight:500;">叢林巴士</div><div class="bb-name">8人皆以 4 歲以上計算：8×¥1,500</div></div></div>
+      <div style="text-align:right"><div class="bb-amount warn">¥12,000</div><div class="bb-note">平日下午部分班次才有網約價</div></div>
+    </div>
+    <div class="bb-row">
+      <div class="bb-cat"><div class="bb-icon">⛩️</div><div><div style="font-size:12px;font-weight:500;">太宰府・金鱗湖・門司港懷舊街</div></div></div>
+      <div style="text-align:right"><div class="bb-amount" style="color:#1D9E75;">¥0　免費</div></div>
+    </div>
+    <div class="bb-row" style="background:#f5f0e8;border-radius:8px;padding:10px 8px;">
+      <div class="bb-cat"><div class="bb-icon">💴</div><div style="font-size:13px;font-weight:700;">門票費用合計</div></div>
+      <div style="text-align:right"><div style="font-size:16px;font-weight:700;">約 ¥46,750</div><div class="bb-note">以 5 大 3 小、三位皆為小學生估算</div></div>
+    </div>
+  </div>
+
+  <div style="background:#FAEEDA;border-radius:10px;padding:12px;font-size:12px;color:#633806;display:flex;gap:8px;margin-bottom:8px;">
+    ⚠️ <span><strong>6/6 週六叢林巴士搶票要訣：</strong>官方 08:50 開始受理、09:15 開園。建議 08:50 前抵達，入園後優先確認巴士場次；若沒搶到，直接改用自駕遊園也很完整。</span>
+  </div>
+
+  <div style="background:#dff0e8;border-radius:10px;padding:12px;font-size:12px;color:#1a5c3a;display:flex;gap:8px;">
+    💡 <span><strong>為何自駕族不需要 KKday/Klook 太宰府柳川套票：</strong>套票內含西鐵電車來回票，但你們全程自駕。單買遊船票現場購更彈性，不被時間綁住。梅枝餅現場¥130買即可。</span>
+  </div>
+  <div class="foot-note">票務代理製作 · 2026 最新票價</div>
+</div>
+
+<!-- ===== HOTEL ===== -->
+<div id="hotel" class="section">
+  <div class="sec-title">住宿安排</div>
+  <div class="notice">
+    <div class="notice-title">🧳 只搬一次行李策略</div>
+    <div class="notice-item">D1–D2：行李放博多飯店，D2 小倉/門司港日歸輕裝</div>
+    <div class="notice-item">D3 下午：帶行李從柳川出發入住由布院（<strong>全程唯一換宿</strong>）</div>
+    <div class="notice-item">D3–D4：行李放由布院旅館，D4 非洲野生動物園輕裝</div>
+    <div class="notice-item">D5：退房（Check-out）後帶行李返博多，直奔機場</div>
+  </div>
+  <div class="hotel-grid">
+    <div class="hotel-card" style="border-top:3px solid #1e4a7a;">
+      <div class="hotel-night" style="color:#1e4a7a;">第 1–2 晚 ✦ 福岡（連住 2 晚）</div>
+      <div class="hotel-name">博多/天神周邊飯店</div>
+      <div class="hotel-area">📍 博多站 5 分鐘圈</div>
+      <div style="font-size:12px;color:#5a4a3a;margin:7px 0;">推薦：Hotel Great Morning、A.T. Hotel Hakata 等家庭型飯店（附廚房或洗衣機更方便）</div>
+      <div class="hotel-features"><span class="hf">停車場確認</span><span class="hf">家庭房優先</span><span class="hf">博多 MING 步行圈</span><span class="hf">屋台徒步可達</span></div>
+    </div>
+    <div class="hotel-card" style="border-top:3px solid #2a6b5c;">
+      <div class="hotel-night" style="color:#2a6b5c;">第 3–4 晚 ✦ 由布院（連住 2 晚）</div>
+      <div class="hotel-name">由布院梅園 GARDEN RESORT（花園度假旅館）</div>
+      <div class="hotel-area">📍 金鱗湖步行圈</div>
+      <div style="font-size:12px;color:#5a4a3a;margin:7px 0;">中文服務・戶外大浴場景觀絕美・含早晚餐評價極高・大型停車場</div>
+      <div class="hotel-features"><span class="hf">露天溫泉</span><span class="hf">中文服務</span><span class="hf">含早晚餐</span><span class="hf">廂型車停車</span></div>
+    </div>
+  </div>
+  <div class="sec-title">由布院旅館預訂確認清單</div>
+  <div id="hotel-check">
+    <div class="cl-item" onclick="chk(this)"><div class="cl-check"></div><div><div class="cl-text">確認「一泊二食」含早晚餐方案（D3晚＋D4晚連住2晚）</div></div></div>
+    <div class="cl-item" onclick="chk(this)"><div class="cl-check"></div><div><div class="cl-text">告知兒童人數：3位小朋友</div><div class="cl-sub">要求兒童替換餐點，去掉生魚片或過生食材</div></div></div>
+    <div class="cl-item" onclick="chk(this)"><div class="cl-check"></div><div><div class="cl-text">確認 Toyota Alphard（豐田 Alphard）大型廂型車停車位</div></div></div>
+    <div class="cl-item" onclick="chk(this)"><div class="cl-check"></div><div><div class="cl-text">確認 D3 辦理入住（Check-in）時間（目標16:30抵達）</div></div></div>
+    <div class="cl-item" onclick="chk(this)"><div class="cl-check"></div><div><div class="cl-text">確認 D5 退房（Check-out）時間（目標09:00前）</div></div></div>
+  </div>
+  <div class="foot-note">住宿代理製作</div>
+</div>
+
+<!-- ===== LUGGAGE ===== -->
+<div id="luggage" class="section">
+  <div class="sec-title">行李準備清單</div>
+  <div class="cs-ok" style="margin-bottom:16px;">
+    <div class="cs-title">✅ 法規上可不加訂，但安全面仍建議評估增高墊</div>
+    <div class="cs-body">若 3 位小朋友都已超過日本法規義務年齡（6歲未滿），<strong>租車公司通常不會強制要求加訂</strong>；但若身高仍未滿 150cm，日本汽車聯盟 JAF 仍建議使用增高墊。</div>
+  </div>
+  <div class="bag-section">
+    <div class="bag-title">🌂 氣候準備（6月梅雨季）</div>
+    <div class="bag-grid">
+      <div class="bag-item"><div class="bi">☔</div><div><div class="bt">折疊傘 × 全家</div><div class="bd">6月梅雨期，每天都可能下雨</div></div></div>
+      <div class="bag-item"><div class="bi">🧥</div><div><div class="bt">薄外套/風衣 × 每人</div><div class="bd">由布院山區早晚涼，冷氣也需要</div></div></div>
+      <div class="bag-item"><div class="bi">👟</div><div><div class="bt">防水鞋或包鞋</div><div class="bd">柳川・旦過市場地面可能濕滑</div></div></div>
+      <div class="bag-item"><div class="bi">🧴</div><div><div class="bt">高係數防曬乳 SPF50+</div><div class="bd">野生動物園戶外時間長，小孩必備</div></div></div>
+    </div>
+  </div>
+  <div class="bag-section">
+    <div class="bag-title">👧 親子必備（3位小朋友）</div>
+    <div class="bag-grid">
+      <div class="bag-item"><div class="bi">💊</div><div><div class="bt">兒童常備藥</div><div class="bd">退燒藥・止瀉藥・蚊蟲藥膏・OK 繃</div></div></div>
+      <div class="bag-item"><div class="bi">🧸</div><div><div class="bt">小玩具/平板（車上用）</div><div class="bd">D3 車程最長（柳川→由布院 1.5hr）</div></div></div>
+      <div class="bag-item"><div class="bi">🩱</div><div><div class="bt">泳衣/溫泉衣物</div><div class="bd">由布院旅館溫泉，浴衣旅館通常提供</div></div></div>
+      <div class="bag-item"><div class="bi">🎒</div><div><div class="bt">兒童小背包</div><div class="bd">D2 日歸、野生動物園自備飲水</div></div></div>
+      <div class="bag-item"><div class="bi">📸</div><div><div class="bt">備用記憶卡/充電線</div><div class="bd">野生動物園拍攝量極大，確保足夠空間</div></div></div>
+      <div class="bag-item"><div class="bi">🪑</div><div><div class="bt">增高墊（Booster Seat）可選</div><div class="bd">日本汽車聯盟 JAF 建議，法規無強制，家長評估</div></div></div>
+    </div>
+  </div>
+  <div class="bag-section">
+    <div class="bag-title">🧳 行李箱與收納</div>
+    <div class="bag-grid">
+      <div class="bag-item"><div class="bi">🧳</div><div><div class="bt">大行李箱 × 3–4 個</div><div class="bd">需能疊放於廂型車行李廂</div></div></div>
+      <div class="bag-item"><div class="bi">🎒</div><div><div class="bt">日用後背包 × 各1</div><div class="bd">D2 日歸主力</div></div></div>
+      <div class="bag-item"><div class="bi">🛍️</div><div><div class="bt">折疊購物袋 × 2–3</div><div class="bd">明太子等伴手禮量大</div></div></div>
+      <div class="bag-item"><div class="bi">❄️</div><div><div class="bt">保冷袋 × 2</div><div class="bd">明太子託運包裝用</div></div></div>
+    </div>
+  </div>
+  <div class="bag-section">
+    <div class="bag-title">📋 證件與重要物件</div>
+    <div class="bag-grid">
+      <div class="bag-item"><div class="bi">🛂</div><div><div class="bt">護照（全員）</div><div class="bd">有效期至少6個月以上</div></div></div>
+      <div class="bag-item"><div class="bi">🚗</div><div><div class="bt">國際駕照＋台灣駕照</div><div class="bd">日本自駕兩者都要隨車攜帶！</div></div></div>
+      <div class="bag-item"><div class="bi">💳</div><div><div class="bt">Visa/Master 信用卡</div><div class="bd">旅館・大型商場刷卡可用</div></div></div>
+      <div class="bag-item"><div class="bi">📱</div><div><div class="bt">日本 SIM 卡或 eSIM</div><div class="bd">導航用，提前購買</div></div></div>
+    </div>
+  </div>
+  <div class="bag-warn">⚠️ <span><strong>明太子帶回台灣：</strong>加工水產品可攜帶，但屬農畜水產品管理範圍，總量請控制在 <strong>6kg 內並主動申報</strong>。託運時用保冷袋雙層密封；<strong>努努雞（肉類）不可帶回台灣</strong>，請在日本吃完。</span></div>
+  <div class="foot-note">行李代理製作</div>
+</div>
+
+<!-- ===== BUDGET ===== -->
+<div id="budget" class="section">
+  <div class="sec-title">旅遊預算規劃</div>
+  <div class="total-box">
+    <h3>💴 全家總預算估算（8人）</h3>
+    <div class="total-grid">
+      <div class="total-item"><div class="ti-l">日本境內總花費</div><div class="ti-v">¥400,000〜500,000</div><div class="ti-n">約 NT$80,000〜100,000</div></div>
+      <div class="total-item"><div class="ti-l">建議攜帶現金</div><div class="ti-v">¥50,000〜70,000</div><div class="ti-n">屋台・市場・停車場現金為主</div></div>
+      <div class="total-item"><div class="ti-l">每人每日預估</div><div class="ti-v">¥8,000〜12,000</div><div class="ti-n">不含住宿・機票</div></div>
+      <div class="total-item"><div class="ti-l">票價修正提醒</div><div class="ti-v">小倉城／柳川／非洲野生動物園已更新</div><div class="ti-n">舊版低估了部分門票與遊船費用</div></div>
+    </div>
+  </div>
+  <div class="sec-title">費用明細</div>
+  <div class="bb">
+    <div class="bb-row"><div class="bb-cat"><div class="bb-icon">🏨</div><div><div style="font-size:12px;font-weight:500;">住宿費</div><div class="bb-name">福岡2晚＋由布院2晚（含早晚餐）</div></div></div><div style="text-align:right"><div class="bb-amount">¥120,000〜180,000</div></div></div>
+    <div class="bb-row"><div class="bb-cat"><div class="bb-icon">🚗</div><div><div style="font-size:12px;font-weight:500;">租車費</div><div class="bb-name">廂型車 5 天＋保險（增高墊視安全考量另計）</div></div></div><div style="text-align:right"><div class="bb-amount">¥40,000〜60,000</div><div class="bb-note" style="color:#1D9E75;">法規可不租，但安全面可再評估</div></div></div>
+    <div class="bb-row"><div class="bb-cat"><div class="bb-icon">⛽</div><div><div style="font-size:12px;font-weight:500;">油費＋高速費</div><div class="bb-name">約560km＋各段高速道路</div></div></div><div style="text-align:right"><div class="bb-amount">¥15,000〜20,000</div></div></div>
+    <div class="bb-row"><div class="bb-cat"><div class="bb-icon">🍽️</div><div><div style="font-size:12px;font-weight:500;">餐飲費</div><div class="bb-name">含屋台・鰻魚飯・各景點餐食</div></div></div><div style="text-align:right"><div class="bb-amount">¥80,000〜110,000</div></div></div>
+    <div class="bb-row"><div class="bb-cat"><div class="bb-icon">🎡</div><div><div style="font-size:12px;font-weight:500;">門票費 <span class="upd">更新</span></div><div class="bb-name">非洲野生動物園・小倉城・柳川遊船（5大3小估算）</div></div></div><div style="text-align:right"><div class="bb-amount">約 ¥46,750</div><div class="bb-note">詳見票價頁</div></div></div>
+    <div class="bb-row"><div class="bb-cat"><div class="bb-icon">🦑</div><div><div style="font-size:12px;font-weight:500;">購物＋伴手禮</div><div class="bb-name">明太子・努努雞・由布院伴手禮等</div></div></div><div style="text-align:right"><div class="bb-amount">¥30,000〜50,000</div></div></div>
+    <div class="bb-row"><div class="bb-cat"><div class="bb-icon">🅿️</div><div><div style="font-size:12px;font-weight:500;">停車費</div><div class="bb-name">各景點停車場費用</div></div></div><div style="text-align:right"><div class="bb-amount">¥5,000〜8,000</div></div></div>
+  </div>
+  <div class="money-tip">💡 <span><strong>換匯建議：</strong>台灣先換¥50,000〜70,000現金，其餘以信用卡支付。另帶 WISE 或 Revolut 備用卡，匯率優於機場兌換。</span></div>
+  <div class="money-tip">💡 <span><strong>現金重點場合：</strong>中洲屋台・旦過市場・梅枝餅・柳川遊船・非洲野生動物園現場票・門司港燒咖哩・各景點停車場。飯店・租車・大型商場刷卡即可。</span></div>
+  <div class="money-tip">💡 <span><strong>兒童優惠明細：</strong>目前仍有柳川遊船與非洲野生動物園入園的兒童價，但小倉城已不是「中學生以下免費」，叢林巴士也改為 4 歲以上同價。</span></div>
+  <div class="foot-note">財務代理製作</div>
+</div>
+
+<script>
+function show(id){
+  document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));
+  document.querySelectorAll('.nav-links button').forEach(b=>b.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  const idx=['home','itinerary','food','ticket','hotel','luggage','budget'].indexOf(id);
+  document.querySelectorAll('.nav-links button')[idx].classList.add('active');
+  window.scrollTo(0,0);
+}
+function toggle(h){
+  const b=h.nextElementSibling,a=h.querySelector('.day-arrow');
+  b.classList.toggle('open');a.classList.toggle('open');
+}
+function chk(item){
+  item.classList.toggle('checked');
+  item.querySelector('.cl-check').textContent=item.classList.contains('checked')?'✓':'';
+}
+document.querySelector('.day-header').click();
+</script>
+</body>
+</html>
